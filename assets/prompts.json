@@ -1,0 +1,79 @@
+{
+  "title": "ASTRAL VEIL",
+  "series_concept": "1980s New Age space magic fantasy animated pilot — 8 continuous 7.0-second vertical 9:16 scenes (56.0s total) with original protagonist (the Hooded Astral Weaver), her liquid-chrome armillary amethyst staff, her prism-crystal Star-Owl familiar, and an original stereo analog synth soundtrack.",
+  "originality_statement": "100% original characters, visuals, typography, and procedurally synthesized audio created during this session. No real people, no borrowed footage, art, music, logos, or existing intellectual property.",
+  "scenes": [
+    {
+      "scene": 1,
+      "time_range_sec": [0.0, 7.0],
+      "midpoint_sec": 3.5,
+      "title": "The Call of the Star",
+      "file": "scene_01.jpg",
+      "shot_type": "Medium-close hero opening hook",
+      "summary": "The Hooded Astral Weaver stands on a floating cosmic cliff beneath a ringed violet nebula planet and aurora, weaving a glowing golden sacred-geometry star sigil with her liquid-chrome armillary staff and prism-crystal Star-Owl familiar."
+    },
+    {
+      "scene": 2,
+      "time_range_sec": [7.0, 14.0],
+      "midpoint_sec": 10.5,
+      "title": "The Floating Crystal Sanctuary",
+      "file": "scene_02.jpg",
+      "shot_type": "Grand wide establishing shot",
+      "summary": "Walking across a curved mirror-chrome bridge paved with glowing neon-cyan sigil tiles, the Weaver and her soaring Star-Owl approach a colossal floating amethyst-and-quartz Crystal Citadel encircled by orbiting chrome planetary rings and stardust waterfalls."
+    },
+    {
+      "scene": 3,
+      "time_range_sec": [14.0, 21.0],
+      "midpoint_sec": 17.5,
+      "title": "The Chrome Astrolabe Altar",
+      "file": "scene_03.jpg",
+      "shot_type": "Medium interior cathedral discovery",
+      "summary": "Inside a soaring crystal-and-chrome cathedral open to an aurora dome, the Weaver reaches toward a levitating Liquid-Chrome Celestial Orrery and rainbow Star-Key prism above a golden lotus-mandala altar while the Star-Owl watches from a crystal sconce."
+    },
+    {
+      "scene": 4,
+      "time_range_sec": [21.0, 28.0],
+      "midpoint_sec": 24.5,
+      "title": "The Astral Guardian Awakens",
+      "file": "scene_04.jpg",
+      "shot_type": "Extreme low-angle confrontation",
+      "summary": "Across a luminous crystal chasm, a colossal original Astral Guardian of interlocking liquid-chrome gyroscopic rings, faceted crystal seraph wings, and a blazing cyan star-nova core awakens amid neon-magenta runic arcs as the Weaver raises her staff."
+    },
+    {
+      "scene": 5,
+      "time_range_sec": [28.0, 35.0],
+      "midpoint_sec": 31.5,
+      "title": "Unleashing the Star-Nova Spell",
+      "file": "scene_05.jpg",
+      "shot_type": "Dynamic diagonal action climax",
+      "summary": "Leaping off a shattering amethyst spire, the Weaver channels a blazing diagonal beam of spun-gold starfire, hot neon-magenta plasma, and sacred-geometry rings from her armillary staff as the Star-Owl dives through comet light."
+    },
+    {
+      "scene": 6,
+      "time_range_sec": [35.0, 42.0],
+      "midpoint_sec": 38.5,
+      "title": "Opening the Liquid-Chrome Gate",
+      "file": "scene_06.jpg",
+      "shot_type": "Kinetic vertical portal ascent",
+      "summary": "Riding a spiraling river of golden stardust and aurora ribbons, the Weaver and Star-Owl soar out of a colossal liquid-chrome and rainbow-crystal Astral Gate opening into a swirling spiral galaxy vortex."
+    },
+    {
+      "scene": 7,
+      "time_range_sec": [42.0, 49.0],
+      "midpoint_sec": 45.5,
+      "title": "The Sea of Singing Crystals",
+      "file": "scene_07.jpg",
+      "shot_type": "Expansive cosmic horizon vista",
+      "summary": "Beyond the gate, the Weaver gazes from a crystal shoreline over a mirror-still liquid-chrome astral sea reflecting twin ringed pastel-rose and opal-cyan planets, floating amethyst islands with stardust waterfalls, and her gliding Star-Owl."
+    },
+    {
+      "scene": 8,
+      "time_range_sec": [49.0, 56.0],
+      "midpoint_sec": 52.5,
+      "title": "Astral Veil Finale",
+      "file": "scene_08.jpg",
+      "shot_type": "Iconic returning-hero finale poster with procedural 1980s liquid-chrome title",
+      "summary": "Returning face-forward atop a prism-crystal spire before a blazing golden eclipse and astrolabe halo, the Weaver stands triumphant with her armillary staff and soaring Star-Owl beneath the gleaming 1980s airbrushed chrome title ASTRAL VEIL."
+    }
+  ]
+}
